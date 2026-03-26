@@ -1,0 +1,109 @@
+StyleCart Frontend - Project Notes
+=================================
+
+1) Project Summary
+------------------
+- Name: StyleCart Frontend
+- Type: Frontend-only ecommerce storefront
+- Framework: Next.js 15 (App Router)
+- Language: TypeScript + React
+- Styling: Tailwind CSS
+
+2) What is implemented
+----------------------
+- Men and women clothing sections
+- Product cards with:
+  - Product image
+  - Name
+  - Rating
+  - Badge
+  - Price
+  - Add to Cart button
+- Cart count and cart total
+- Working UI controls:
+  - Header menu buttons (Men/Women/New In/Sale)
+  - Hero section buttons (Shop Now/Browse Products/View Offers)
+  - Section-level View All buttons
+- Search products by text
+- Sorting options:
+  - Featured
+  - Price low to high
+  - Price high to low
+  - Rating high to low
+- Offer toggle:
+  - Applies 10% discount to cart total
+- Clear cart action
+- Empty state when search has no results
+- Responsive layout for mobile/desktop
+
+3) Important paths and files
+----------------------------
+- app/page.tsx
+  Main UI and all client-side interactions
+- app/layout.tsx
+  Metadata and root layout
+- app/globals.css
+  Global styling and base colors
+- public/images/men
+  Men collection images (jpg/svg)
+- public/images/women
+  Women collection images (jpg/svg)
+- README.md
+  GitHub project documentation
+- .gitignore
+  Ignore rules for clean repository upload
+
+4) Commands
+-----------
+- Install dependencies:
+  npm install
+- Run development:
+  npm run dev
+- Lint:
+  npm run lint
+- Build production:
+  npm run build
+- Start production build:
+  npm run start
+
+5) Dependencies
+---------------
+- next
+- react
+- react-dom
+- typescript
+- tailwindcss
+- postcss
+- autoprefixer
+- eslint
+- eslint-config-next
+- @types/node
+- @types/react
+- @types/react-dom
+- @eslint/eslintrc
+
+6) Current limitations (expected for frontend demo)
+---------------------------------------------------
+- No backend/API/database
+- No real checkout/payment flow
+- No user login/authentication
+- Cart data resets after refresh (not persisted)
+
+7) Upload checklist for GitHub
+------------------------------
+- Ensure project runs with:
+  npm install
+  npm run dev
+- Confirm lint passes:
+  npm run lint
+- Push source files except ignored files in .gitignore
+- Include README.md for project overview
+
+8) Future improvements (optional)
+---------------------------------
+- Add product details page
+- Add localStorage cart persistence
+- Add category filters
+- Add toast notifications on cart actions
+- Add dark/light theme toggle
+- Connect to backend and real product API
