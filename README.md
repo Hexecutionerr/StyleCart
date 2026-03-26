@@ -40,7 +40,8 @@ Designed with a focus on **clean UI, smooth UX, and real-world shopping interact
 ## 📸 Screenshots
 
 ### 🏠 Homepage
-![Homepage](public/screenshots/home.png)
+![image alt]([public/screenshots/home.png](https://github.com/Hexecutionerr/StyleCart/blob/main/HomePAge.jpg.png?raw=true))
+
 
 
 ### 🛍️ Products
