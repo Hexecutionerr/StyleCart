@@ -37,7 +37,6 @@ Designed with a focus on **clean UI, smooth UX, and real-world shopping interact
 * Smart empty-state UI for no results
 
 ---
-## 📸 Screenshots
 
 ## 📸 Screenshots
 
