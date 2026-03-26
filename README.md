@@ -37,6 +37,17 @@ Designed with a focus on **clean UI, smooth UX, and real-world shopping interact
 * Smart empty-state UI for no results
 
 ---
+## 📸 Screenshots
+
+### 🏠 Homepage
+![Homepage](public/screenshots/home.png)
+
+
+### 🛍️ Products
+![Products](public/screenshots/products.png)
+
+### 🛒 Cart
+![Cart](public/screenshots/cart.png)
 
 ### 🎯 UI Interactions
 
