@@ -39,16 +39,16 @@ Designed with a focus on **clean UI, smooth UX, and real-world shopping interact
 ---
 ## 📸 Screenshots
 
+## 📸 Screenshots
+
 ### 🏠 Homepage
-![image alt]([public/screenshots/home.png](https://github.com/Hexecutionerr/StyleCart/blob/main/HomePAge.jpg.png?raw=true))
+![Homepage](https://github.com/Hexecutionerr/StyleCart/blob/main/HomePAge.jpg.png?raw=true)
 
+### 👕 Men's Collection
+![Men](https://github.com/Hexecutionerr/StyleCart/blob/main/Mens-Collections.jpg.png?raw=true)
 
-
-### 🛍️ Products
-![Products](public/screenshots/products.png)
-
-### 🛒 Cart
-![Cart](public/screenshots/cart.png)
+### 👗 Women's Collection
+![Women](https://github.com/Hexecutionerr/StyleCart/blob/main/Womens-Collection.jpg.png?raw=true)
 
 ### 🎯 UI Interactions
 
